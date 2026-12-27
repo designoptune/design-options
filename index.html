@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design Options | CAD and BIM outsourcing</title>
+<meta name="description" content="Design Options: outsourced CAD drafting and BIM modelling for architects and interior designers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="hero band">
+  <header>
+    <a class="name" href="#"><img src="logo-white.png" alt="Design Options" width="1200" height="382"></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#engage">Ways to work</a>
+      <a class="cta" href="#contact">Send a project</a>
+    </nav>
+  </header>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>CAD and BIM production for architects and interior designers</h1>
+      <p>Send us sketches, markups or a half-finished model. We draw it, model it and return files built to your office standards.</p>
+      <p class="actions"><a class="btn" href="#contact">Send a project</a> <a class="plain" href="#services">See what we produce</a></p>
+    </div>
+    <figure>
+      <svg id="model" role="img" aria-label="Floor plan of a one-bedroom suite whose walls and furniture rise into a 3D model"></svg>
+      <div class="lift">
+        <label for="lift">CAD plan</label>
+        <input id="lift" type="range" min="0" max="100" value="100" aria-label="Raise the CAD plan into a BIM model">
+        <span aria-hidden="true">BIM model</span>
+      </div>
+    </figure>
+  </div>
+</div>
+
+<main id="main">
+  <section class="band" id="services">
+    <h2>What we produce</h2>
+    <div class="services">
+      <div>
+        <h3>Architecture</h3>
+        <ul>
+          <li>Plans, sections and elevations</li>
+          <li>Tender and construction drawing sets</li>
+          <li>Wall, stair and façade details</li>
+          <li>Door, window and area schedules</li>
+          <li>As-built drawings</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Interiors</h3>
+        <ul>
+          <li>Furniture, finishes and partition plans</li>
+          <li>Reflected ceiling and lighting plans</li>
+          <li>Interior elevations</li>
+          <li>Joinery and millwork details</li>
+          <li>FF&amp;E and finishes schedules</li>
+        </ul>
+      </div>
+      <div>
+        <h3>BIM</h3>
+        <ul>
+          <li>Revit models from CAD, PDF or sketches</li>
+          <li>Loadable furniture, lighting and joinery families</li>
+          <li>Sheets, view templates and parameters</li>
+          <li>Clash checks against other disciplines</li>
+          <li>IFC, NWC and DWG exports</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band swap">
+    <h2>What you send, what you get back</h2>
+    <dl>
+      <div><dt>Marked-up PDF</dt><dd>Updated sheets, with every comment closed or queried</dd></div>
+      <div><dt>Hand sketch or concept deck</dt><dd>Dimensioned plans, elevations and details</dd></div>
+      <div><dt>Old CAD drawings</dt><dd>A clean Revit model with sheets set up</dd></div>
+      <div><dt>Furniture specification</dt><dd>Revit families and a matching FF&amp;E schedule</dd></div>
+    </dl>
+  </section>
+
+  <section class="band" id="process">
+    <div class="markup">
+      <figure>
+        <svg id="elev" class="before" viewBox="0 0 760 430" role="img" aria-label="Interior elevation of a bedroom wall with blue markups"></svg>
+        <fieldset>
+          <legend class="vh">Drawing state</legend>
+          <label><input type="radio" name="state" id="st-before" value="before" checked><span>Your markup</span></label>
+          <label><input type="radio" name="state" id="st-after" value="after"><span>Our revision</span></label>
+        </fieldset>
+      </figure>
+      <div>
+        <h2>You mark it up. We turn it around.</h2>
+        <ol>
+          <li><b>Brief</b>You send the files, your CAD or BIM standards and the date you need them.</li>
+          <li><b>Sample</b>We complete one sheet or room first, so you can correct the style before we do the rest.</li>
+          <li><b>Production</b>We draw or model the full scope and collect questions in one list.</li>
+          <li><b>Check and issue</b>A second person checks the set against your brief before it reaches you.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band black" id="engage">
+    <h2>Ways to work with us</h2>
+    <div class="ways">
+      <div><h3>By the project</h3><p>A fixed scope and drawing list, quoted before we start. Suits a tender set or a model with a clear end.</p></div>
+      <div><h3>By the hour</h3><p>Send work as it comes up. Suits revisions, markups and deadline weeks.</p></div>
+      <div><h3>A dedicated team</h3><p>The same people on your projects each month, working in your templates. Suits a steady workload.</p></div>
+    </div>
+  </section>
+
+  <section class="band faq">
+    <h2>Before you send anything</h2>
+    <div>
+      <details open><summary>Whose drawing standards do you follow?</summary><p>Yours. Send your template, layer list, title block and plot styles with the brief. If you don't have them, we agree a set with you on the sample sheet.</p></details>
+      <details><summary>Which files can you work with?</summary><p>AutoCAD DWG and DXF, Revit RVT and RFA, IFC, and PDF or scanned drawings. Tell us which software version you use so the files open at your end.</p></details>
+      <details><summary>Can you work in our cloud model?</summary><p>Yes, if you invite us to the project. We can also work in a detached copy and send it back.</p></details>
+      <details><summary>Is our work kept confidential?</summary><p>Yes. We can sign your non-disclosure agreement before you share any files.</p></details>
+    </div>
+  </section>
+
+  <section class="band blue" id="contact">
+    <div class="contact">
+      <div>
+        <h2>Send us a project</h2>
+        <p>Tell us what you need drawn or modelled and when. You can attach files to the email before you send it.</p>
+        <!-- EDIT: contact email. The form uses this address too. -->
+        <p><a id="email" href="mailto:hello@example.com">hello@example.com</a></p>
+      </div>
+      <form id="form">
+        <label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required>
+        <label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization">
+        <label for="f-type">Type of work</label>
+        <select id="f-type" name="type"><option>Architectural CAD drawings</option><option>Interior CAD drawings</option><option>Revit / BIM modelling</option><option>Revit families</option><option>Something else</option></select>
+        <label for="f-msg">What do you need, and by when?</label><textarea id="f-msg" name="msg" rows="4" required></textarea>
+        <button class="btn">Write the email</button>
+        <p id="status" role="status">This opens your email app with the details filled in.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <img src="logo-black.png" alt="Design Options" width="1200" height="382" loading="lazy">
+  <span>CAD and BIM outsourcing for architecture and interiors</span>
+  <a href="#">Back to top</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
